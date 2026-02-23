@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadística y Probabilidad | De Datos a Decisiones</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="comic-icon">🎲</span>
+                <span>EstadísticaPE</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#modulos" class="nav-link">Módulos</a>
+                <a href="#datos" class="nav-link">Datos</a>
+                <a href="#probability-section" class="nav-link">Probabilidad</a>
+                <a href="#combinatorics-section" class="nav-link">Combinatoria</a>
+            </nav>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar modo claro/oscuro">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1 class="hero-title">Estadística y Probabilidad</h1>
+            <p class="hero-subtitle">De Datos a Decisiones con Análisis Completo</p>
+            <p class="hero-description">
+                Guía práctica para ingresar datos, generar muestras, calcular medidas, 
+                construir tablas y visualizar resultados.
+            </p>
+            <div class="hero-buttons">
+                <a href="#modulos" class="btn btn-primary">
+                    <i class="fas fa-play"></i> Comenzar
+                </a>
+                <a href="#datos" class="btn btn-secondary">
+                    <i class="fas fa-download"></i> Ir a Datos
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="stats-preview">
+                <a href="#datos" class="stat-card">
+                    <i class="fas fa-database"></i>
+                    <span>Datos</span>
+                </a>
+                <a href="#stats-results" class="stat-card">
+                    <i class="fas fa-calculator"></i>
+                    <span>Cálculos</span>
+                </a>
+                <a href="#charts-section" class="stat-card">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Gráficos</span>
+                </a>
+                <a href="#probability-section" class="stat-card">
+                    <i class="fas fa-dice"></i>
+                    <span>Probabilidad</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Módulos Section -->
+    <section class="modules-section" id="modulos">
+        <h2 class="section-title">Módulos de Análisis</h2>
+        <div class="modules-grid">
+            <!-- Módulo Datos -->
+            <div class="module-card" data-module="datos">
+                <div class="module-icon">
+                    <i class="fas fa-keyboard"></i>
+                </div>
+                <h3>Ingreso de Datos</h3>
+                <p>Ingreso manual o generación aleatoria de mínimo 20 datos numéricos</p>
+                <div class="module-features">
+                    <span class="feature-tag">Manual</span>
+                    <span class="feature-tag">Aleatorio</span>
+                </div>
+            </div>
+
+            <!-- Módulo Estadística -->
+            <div class="module-card" data-module="estadistica">
+                <div class="module-icon">
+                    <i class="fas fa-square-root-alt"></i>
+                </div>
+                <h3>Estadística Descriptiva</h3>
+                <p>Cálculo de medidas de tendencia central y dispersión</p>
+                <div class="module-features">
+                    <span class="feature-tag">Media</span>
+                    <span class="feature-tag">Mediana</span>
+                    <span class="feature-tag">Moda</span>
+                </div>
+            </div>
+
+            <!-- Módulo Frecuencias -->
+            <div class="module-card" data-module="frecuencias">
+                <div class="module-icon">
+                    <i class="fas fa-table"></i>
+                </div>
+                <h3>Tabla de Frecuencias</h3>
+                <p>Construcción de tablas con frecuencias absolutas y relativas</p>
+                <div class="module-features">
+                    <span class="feature-tag">fi</span>
+                    <span class="feature-tag">fr</span>
+                    <span class="feature-tag">Fi</span>
+                    <span class="feature-tag">Fr</span>
+                </div>
+            </div>
+
+            <!-- Módulo Gráficos -->
+            <div class="module-card" data-module="graficos">
+                <div class="module-icon">
+                    <i class="fas fa-chart-area"></i>
+                </div>
+                <h3>Gráficos Estadísticos</h3>
+                <p>Visualización de datos mediante diferentes tipos de gráficos</p>
+                <div class="module-features">
+                    <span class="feature-tag">Histograma</span>
+                    <span class="feature-tag">Ojiva</span>
+                    <span class="feature-tag">Pareto</span>
+                </div>
+            </div>
+
+            <!-- Módulo Conjuntos -->
+            <div class="module-card" data-module="conjuntos">
+                <div class="module-icon">
+                    <i class="fas fa-circle-nodes"></i>
+                </div>
+                <h3>Operaciones con Conjuntos</h3>
+                <p>Unión, intersección, diferencia y diagramas de Venn</p>
+                <div class="module-features">
+                    <span class="feature-tag">∪ Unión</span>
+                    <span class="feature-tag">∩ Intersección</span>
+                </div>
+            </div>
+
+            <!-- Módulo Probabilidad -->
+            <div class="module-card" data-module="probabilidad">
+                <div class="module-icon">
+                    <i class="fas fa-dice"></i>
+                </div>
+                <h3>Probabilidad</h3>
+                <p>Cálculo de probabilidades simples y compuestas</p>
+                <div class="module-features">
+                    <span class="feature-tag">P(A)</span>
+                    <span class="feature-tag">P(A|B)</span>
+                </div>
+            </div>
+
+            <!-- Módulo Multiplicativa -->
+            <div class="module-card" data-module="multiplicativa">
+                <div class="module-icon">
+                    <i class="fas fa-sitemap"></i>
+                </div>
+                <h3>Regla Multiplicativa</h3>
+                <p>Regla multiplicativa y diagramas de árbol</p>
+                <div class="module-features">
+                    <span class="feature-tag">Árbol</span>
+                    <span class="feature-tag">Eventos</span>
+                </div>
+            </div>
+
+            <!-- Módulo Combinatoria -->
+            <div class="module-card" data-module="combinatoria">
+                <div class="module-icon">
+                    <i class="fas fa-shuffle"></i>
+                </div>
+                <h3>Permutaciones y Combinaciones</h3>
+                <p>Cálculo de arreglos ordenados y no ordenados</p>
+                <div class="module-features">
+                    <span class="feature-tag">nPr</span>
+                    <span class="feature-tag">nCr</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Datos -->
+    <section class="data-section" id="datos">
+        <h2 class="section-title">Gestión de Datos</h2>
+        
+        <div class="data-container">
+            <!-- Panel de Entrada -->
+            <div class="data-panel input-panel">
+                <h3><i class="fas fa-edit"></i> Entrada de Datos</h3>
+                
+                <div class="input-tabs">
+                    <button class="tab-btn active" data-tab="manual">
+                        <i class="fas fa-keyboard"></i> Manual
+                    </button>
+                    <button class="tab-btn" data-tab="aleatorio">
+                        <i class="fas fa-random"></i> Aleatorio
+                    </button>
+                </div>
+
+                <!-- Tab Manual -->
+                <div class="tab-content active" id="tab-manual">
+                    <label for="datos-manuales">Ingrese datos separados por coma:</label>
+                    <textarea id="datos-manuales" placeholder="Ej: 12, 45, 23, 67, 89, 34, 56, 78, 90, 12, 45, 67, 23, 89, 34, 56, 78, 90, 23, 45"></textarea>
+                    <button class="btn btn-primary" onclick="procesarDatosManuales()">
+                        <i class="fas fa-check"></i> Procesar Datos
+                    </button>
+                </div>
+
+                <!-- Tab Aleatorio -->
+                <div class="tab-content" id="tab-aleatorio">
+                    <div class="random-controls">
+                        <div class="control-group">
+                            <label for="cantidad">Cantidad:</label>
+                            <input type="number" id="cantidad" value="20" min="20" max="100">
+                        </div>
+                        <div class="control-group">
+                            <label for="minimo">Mínimo:</label>
+                            <input type="number" id="minimo" value="1">
+                        </div>
+                        <div class="control-group">
+                            <label for="maximo">Máximo:</label>
+                            <input type="number" id="maximo" value="100">
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="generarDatosAleatorios()">
+                        <i class="fas fa-dice"></i> Generar Datos
+                    </button>
+                </div>
+            </div>
+
+            <!-- Panel de Visualización -->
+            <div class="data-panel display-panel">
+                <h3><i class="fas fa-database"></i> Datos Actuales</h3>
+                <div class="data-info">
+                    <span id="data-count">0 elementos</span>
+                </div>
+                <div class="data-display" id="data-display">
+                    <p class="empty-message">No hay datos cargados. Ingrese datos manualmente o genere datos aleatorios.</p>
+                </div>
+                <div class="data-actions">
+                    <button class="btn btn-secondary" onclick="limpiarDatos()">
+                        <i class="fas fa-trash"></i> Limpiar
+                    </button>
+                    <button class="btn btn-secondary" onclick="exportarDatos()">
+                        <i class="fas fa-download"></i> Exportar
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Resultados Estadísticos -->
+        <div class="stats-results" id="stats-results" style="display: none;">
+            <h3><i class="fas fa-chart-pie"></i> Resultados Estadísticos</h3>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-label">Media</span>
+                    <span class="stat-value" id="stat-media">-</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Mediana</span>
+                    <span class="stat-value" id="stat-mediana">-</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Moda</span>
+                    <span class="stat-value" id="stat-moda">-</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Mínimo</span>
+                    <span class="stat-value" id="stat-min">-</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Máximo</span>
+                    <span class="stat-value" id="stat-max">-</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Rango</span>
+                    <span class="stat-value" id="stat-rango">-</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabla de Frecuencias -->
+        <div class="frequency-section" id="frequency-section" style="display: none;">
+            <h3><i class="fas fa-table"></i> Tabla de Frecuencias</h3>
+            <div class="table-container">
+                <table class="frequency-table" id="frequency-table">
+                    <thead>
+                        <tr>
+                            <th>Clase</th>
+                            <th>Intervalo</th>
+                            <th>Marca (xi)</th>
+                            <th>fi</th>
+                            <th>fr</th>
+                            <th>Fi</th>
+                            <th>Fr</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Gráficos -->
+        <div class="charts-section" id="charts-section" style="display: none;">
+            <h3><i class="fas fa-chart-bar"></i> Visualización de Datos</h3>
+            <div class="charts-tabs">
+                <button class="chart-tab-btn active" data-chart="histograma">Histograma</button>
+                <button class="chart-tab-btn" data-chart="poligono">Polígono</button>
+                <button class="chart-tab-btn" data-chart="ojiva">Ojiva</button>
+                <button class="chart-tab-btn" data-chart="pareto">Pareto</button>
+            </div>
+            <div class="chart-container">
+                <canvas id="main-chart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Probabilidad -->
+    <div class="probability-section" id="probability-section">
+        <h3><i class="fas fa-dice"></i> Calculadora de Probabilidad</h3>
+        
+        <div class="prob-grid">
+            <!-- Probabilidad Simple -->
+            <div class="prob-card">
+                <div class="prob-card-header">
+                    <i class="fas fa-percentage"></i>
+                    <h4>Probabilidad Simple</h4>
+                </div>
+                <div class="prob-card-body">
+                    <div class="input-row">
+                        <label>Casos favorables:</label>
+                        <input type="number" id="prob-favorables" value="1" min="0">
+                    </div>
+                    <div class="input-row">
+                        <label>Casos totales:</label>
+                        <input type="number" id="prob-totales" value="6" min="1">
+                    </div>
+                    <button class="btn btn-primary btn-sm" onclick="calcularProbSimple()">
+                        Calcular P(A)
+                    </button>
+                    <div class="prob-result" id="result-simple">
+                        <span class="result-label">P(A) =</span>
+                        <span class="result-value">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Probabilidad Condicional -->
+            <div class="prob-card">
+                <div class="prob-card-header">
+                    <i class="fas fa-code-branch"></i>
+                    <h4>Probabilidad Condicional</h4>
+                </div>
+                <div class="prob-card-body">
+                    <div class="input-row">
+                        <label>P(A ∩ B):</label>
+                        <input type="number" id="prob-ab" value="0.2" min="0" max="1" step="0.01">
+                    </div>
+                    <div class="input-row">
+                        <label>P(B):</label>
+                        <input type="number" id="prob-b" value="0.5" min="0" max="1" step="0.01">
+                    </div>
+                    <button class="btn btn-primary btn-sm" onclick="calcularProbCondicional()">
+                        Calcular P(A|B)
+                    </button>
+                    <div class="prob-result" id="result-condicional">
+                        <span class="result-label">P(A|B) =</span>
+                        <span class="result-value">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Regla Multiplicativa -->
+            <div class="prob-card">
+                <div class="prob-card-header">
+                    <i class="fas fa-times"></i>
+                    <h4>Regla Multiplicativa</h4>
+                </div>
+                <div class="prob-card-body">
+                    <div class="input-row">
+                        <label>P(A):</label>
+                        <input type="number" id="mult-pa" value="0.5" min="0" max="1" step="0.01">
+                    </div>
+                    <div class="input-row">
+                        <label>P(B|A):</label>
+                        <input type="number" id="mult-pba" value="0.6" min="0" max="1" step="0.01">
+                    </div>
+                    <button class="btn btn-primary btn-sm" onclick="calcularReglaMultiplicativa()">
+                        Calcular P(A ∩ B)
+                    </button>
+                    <div class="prob-result" id="result-multiplicativa">
+                        <span class="result-label">P(A ∩ B) =</span>
+                        <span class="result-value">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Teorema de Bayes -->
+            <div class="prob-card">
+                <div class="prob-card-header">
+                    <i class="fas fa-balance-scale"></i>
+                    <h4>Teorema de Bayes</h4>
+                </div>
+                <div class="prob-card-body">
+                    <div class="input-row">
+                        <label>P(B|A):</label>
+                        <input type="number" id="bayes-pba" value="0.8" min="0" max="1" step="0.01">
+                    </div>
+                    <div class="input-row">
+                        <label>P(A):</label>
+                        <input type="number" id="bayes-pa" value="0.3" min="0" max="1" step="0.01">
+                    </div>
+                    <div class="input-row">
+                        <label>P(B):</label>
+                        <input type="number" id="bayes-pb" value="0.5" min="0" max="1" step="0.01">
+                    </div>
+                    <button class="btn btn-primary btn-sm" onclick="calcularBayes()">
+                        Calcular P(A|B)
+                    </button>
+                    <div class="prob-result" id="result-bayes">
+                        <span class="result-label">P(A|B) =</span>
+                        <span class="result-value">-</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Diagrama de Árbol -->
+        <div class="tree-diagram-section">
+            <h4><i class="fas fa-sitemap"></i> Diagrama de Árbol</h4>
+            <div class="tree-controls">
+                <div class="tree-input-group">
+                    <label>Evento 1 (separar por coma):</label>
+                    <input type="text" id="tree-nivel1" placeholder="0.3, 0.7" value="0.3, 0.7">
+                </div>
+                <div class="tree-input-group">
+                    <label>Evento 2 (para cada rama):</label>
+                    <input type="text" id="tree-nivel2" placeholder="0.6, 0.4" value="0.6, 0.4">
+                </div>
+                <button class="btn btn-primary" onclick="generarArbolProbabilidad()">
+                    <i class="fas fa-project-diagram"></i> Generar Árbol
+                </button>
+            </div>
+            <div class="tree-display" id="tree-display">
+                <p class="empty-message">Configure los eventos y genere el diagrama.</p>
+            </div>
+        </div>
+
+        <!-- Sección de Combinatoria -->
+        <div class="combinatorics-section" id="combinatorics-section">
+            <h3><i class="fas fa-sort-numeric-up"></i> Permutaciones y Combinaciones</h3>
+            
+            <div class="comb-grid">
+                <div class="comb-card">
+                    <div class="comb-card-header">
+                        <i class="fas fa-random"></i>
+                        <h4>Permutaciones P(n,r)</h4>
+                    </div>
+                    <div class="comb-card-body">
+                        <div class="input-row">
+                            <label>n (total):</label>
+                            <input type="number" id="perm-n" value="5" min="0">
+                        </div>
+                        <div class="input-row">
+                            <label>r (elegir):</label>
+                            <input type="number" id="perm-r" value="3" min="0">
+                        </div>
+                        <button class="btn btn-primary btn-sm" onclick="calcularPermutacion()">
+                            Calcular
+                        </button>
+                        <div class="comb-result" id="result-perm">
+                            <span class="result-formula">P(5,3) =</span>
+                            <span class="result-value">60</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comb-card">
+                    <div class="comb-card-header">
+                        <i class="fas fa-layer-group"></i>
+                        <h4>Combinaciones C(n,r)</h4>
+                    </div>
+                    <div class="comb-card-body">
+                        <div class="input-row">
+                            <label>n (total):</label>
+                            <input type="number" id="comb-n" value="5" min="0">
+                        </div>
+                        <div class="input-row">
+                            <label>r (elegir):</label>
+                            <input type="number" id="comb-r" value="3" min="0">
+                        </div>
+                        <button class="btn btn-primary btn-sm" onclick="calcularCombinacion()">
+                            Calcular
+                        </button>
+                        <div class="comb-result" id="result-comb">
+                            <span class="result-formula">C(5,3) =</span>
+                            <span class="result-value">10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comb-card">
+                    <div class="comb-card-header">
+                        <i class="fas fa-exclamation"></i>
+                        <h4>Factorial n!</h4>
+                    </div>
+                    <div class="comb-card-body">
+                        <div class="input-row">
+                            <label>n:</label>
+                            <input type="number" id="fact-n" value="5" min="0" max="170">
+                        </div>
+                        <button class="btn btn-primary btn-sm" onclick="calcularFactorial()">
+                            Calcular
+                        </button>
+                        <div class="comb-result" id="result-fact">
+                            <span class="result-formula">5! =</span>
+                            <span class="result-value">120</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>📊 Proyecto de Probabilidad y Estadística | 2026</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/modules/utils.js"></script>
+    <script src="js/modules/dataManager.js"></script>
+    <script src="js/modules/statistics.js"></script>
+    <script src="js/modules/frequency.js"></script>
+    <script src="js/modules/sets.js"></script>
+    <script src="js/modules/probability.js"></script>
+    <script src="js/modules/combinatorics.js"></script>
+    <script src="js/modules/probabilityUI.js"></script>
+    <script src="js/modules/charts.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
